@@ -1,0 +1,67 @@
+/* ==============================
+   MAIN APP
+============================== */
+.stApp{
+    background:#1E1E1E;
+    color:white;
+}
+
+/* ==============================
+   SIDEBAR
+============================== */
+[data-testid="stSidebar"]{
+    background:linear-gradient(180deg,#2C2C2C,#111111);
+}
+
+[data-testid="stSidebar"] *{
+    color:white;
+}
+
+/* ==============================
+   BUTTONS
+============================== */
+.stButton > button{
+    background:#4F46E5;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.stButton > button:hover{
+    background:#2563EB;
+    transform:scale(1.03);
+}
+
+/* ==============================
+   CUSTOM CARD
+============================== */
+.card{
+    background:#2D2D2D;
+    color:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.4);
+    margin-bottom:20px;
+}
+
+/* Card Heading */
+.card h3{
+    color:#60A5FA;
+}
+
+/* Card Value */
+.card h1{
+    color:white;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6{
+    color:white;
+}
+
+/* Paragraphs */
+p{
+    color:#E5E5E5;
+}
